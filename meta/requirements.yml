@@ -1,3 +1,7 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v2.1.2
 - name: andrewrothstein.dnsmasq
-  version: v2.1.2
+  src: https://github.com/andrewrothstein/ansible-dnsmasq.git
+  scm: git
+  version: 75adf82a0c7ce0ab2c333280cc968661a39d74b1
